@@ -49,8 +49,9 @@ const StartPage = () => {
 
         <p>
           Currently, I&apos;m an AI engineer at Virima Technologies, building
-          governance and guardrails for agents. In parallel, I&apos;m also
-          working on making a language model that can run on a CPU.
+          governance, guardrails and evaluation pipelines for agents. In
+          parallel, I&apos;m also working on making a language model that can
+          run on a CPU.
         </p>
 
         <p>
