@@ -44,7 +44,7 @@ const StartPage = () => {
 
         <p>
           I train machines to be smart so that they can make people dumb (jk,
-          but it&apos;s happening).
+          but it&apos;s happening) or smarter (hello rare earth metal).
         </p>
 
         <p>
