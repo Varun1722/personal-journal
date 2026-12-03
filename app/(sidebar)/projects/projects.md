@@ -4,9 +4,16 @@
 
 *Virima Technologies, India · Sep 2025 – Present*
 
-- Engineered a text-to-SQL engine and benchmarked it on the BIRD dataset, achieving Execution Accuracy (EX) of 61.2% on raw BIRD and 72.28% on cleaned BIRD.
-- Made the engine domain-specific using business rules, achieving over 95% query accuracy while maintaining sub-15-second execution runtimes at around $0.01 per query.
-- Architected robust AI infrastructure by integrating Bifrost as an AI gateway and governance layer, implementing LLM Guard for strict guardrails, and using OpenTelemetry with SigNoz for comprehensive system observability.
+- Ideated and Engineered an end-to-end GenBI service containing text-to-SQL pipeline from scratch featuring
+schema-aware context management, conversation memory, and Trino execution.
+- Built offline and production evaluations using Langfuse; achieved 95%+ query accuracy on an internal
+dataset and benchmarked separately on BIRD Mini-Dev.
+- Reduced query latency from 40+ seconds on average to under 15 seconds at p95, and cost from $0.10 to
+$0.01 per query—a 90% cost reduction.
+- Deployed ITQ on Kubernetes with self-authored Helm charts and values files; integrated Bifrost, LLM
+Guard, and OpenTelemetry/SigNoz for governance, guardrails, and observability.
+- Building governance, guardrails, and automated evaluations on prompt and model changes for a
+multi-agent platform integrating OpenClaw, Pi, and Hermes harnesses.
 
 ### AI Engineer
 
@@ -20,7 +27,7 @@
 ## done?
 
 - [small-GPT](https://github.com/Varun1722/super-miniGPT): built a small language model from scratch
-- [heisenberg](https://drug-repurposing-heisenberg.vercel.app): a drug repurposing engine to find potential drug for rare diseases 
+- [heisenberg](https://drug-repurposing-heisenberg.vercel.app): a drug repurposing engine to find potential drug for rare diseases (a working prototype complimenting the research)
 - [voice-M.D.](https://github.com/Varun1722/Pharmacy-Voice-Agent): a voice-enabled virtual pharmacy assistant for interacting with a pharmacy system
 - [pep-guardiola-system](https://github.com/Varun1722/Player-ReID): football analysis system focused on player re-identification
 
