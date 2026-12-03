@@ -8,8 +8,8 @@
 schema-aware context management, conversation memory, and Trino execution.
 - Built offline and production evaluations using Langfuse; achieved 95%+ query accuracy on an internal
 dataset and benchmarked separately on BIRD Mini-Dev.
-- Reduced query latency from 40+ seconds on average to under 15 seconds at p95, and cost from $0.10 to
-$0.01 per query—a 90% cost reduction.
+- Reduced query latency from 40+ seconds on average to under 15 seconds at p95, and cost from \$0.10 to
+\$0.01 per query—a 90% cost reduction.
 - Deployed ITQ on Kubernetes with self-authored Helm charts and values files; integrated Bifrost, LLM
 Guard, and OpenTelemetry/SigNoz for governance, guardrails, and observability.
 - Building governance, guardrails, and automated evaluations on prompt and model changes for a
