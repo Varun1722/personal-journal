@@ -27,7 +27,13 @@ const SELECTED: Project[] = [
     field: "drug repurposing",
     description:
       "Name a disease. It reads the studies and trials, ranks existing drugs, then checks up to 100 of them down to a shortlist of ten for a researcher to review. A working prototype.",
-    links: [{ text: "try it", href: "https://www.heisenberglabs.in" }],
+    links: [
+      { text: "try it", href: "https://www.heisenberglabs.in" },
+      {
+        text: "essay",
+        href: "https://www.heisenberglabs.in/blog/drug-repurposing-has-a-checking-problem",
+      },
+    ],
   },
   {
     name: "small-neptune",
