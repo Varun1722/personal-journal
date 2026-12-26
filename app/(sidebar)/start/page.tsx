@@ -82,7 +82,8 @@ const StartPage = () => {
         </p>
 
         <p>
-          see my <Link href="/projects">work portfolio</Link>.
+          see my <Link href="/projects">projects</Link> and{" "}
+          <Link href="/work">work experience</Link>.
         </p>
       </article>
     </div>
