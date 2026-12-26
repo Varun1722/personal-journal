@@ -30,6 +30,13 @@ const SELECTED: Project[] = [
     links: [{ text: "try it", href: "https://www.heisenberglabs.in" }],
   },
   {
+    name: "small-neptune",
+    when: "in progress",
+    field: "language models",
+    description:
+      "A 100M-parameter language model in a file under 100 MB, meant to run on a plain CPU with no GPU.",
+  },
+  {
     name: "voice-M.D.",
     when: "2025",
     field: "voice agents",
@@ -75,13 +82,6 @@ const RESEARCH: Project[] = [
     field: "link prediction",
     description:
       "Improving link prediction between drugs and diseases, to find new uses for existing drugs. I started this as a research student at LNMIIT, advised by Dr. Abhijit Adhikari.",
-  },
-  {
-    name: "small-neptune",
-    when: "in progress",
-    field: "language models",
-    description:
-      "A 100M-parameter language model in a file under 100 MB, meant to run on a plain CPU with no GPU.",
   },
 ];
 
