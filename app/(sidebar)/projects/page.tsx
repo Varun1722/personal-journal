@@ -4,8 +4,9 @@ import MarkdownContent from "@/components/posts/MarkdownContent";
 import { PROJECTS_MD } from "@/config/paths";
 
 export const metadata: Metadata = {
-  title: "projects",
-  description: "things i've built",
+  title: "AI, LLM & drug repurposing projects",
+  description:
+    "Projects and work by Varun Goyal: Heisenberg for drug repurposing, small language models built from scratch, text-to-SQL and agent evals at Virima, voice agents, and player re-identification.",
 };
 
 export const dynamic = "force-static";

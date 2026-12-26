@@ -14,17 +14,19 @@ import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/config/site";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: SITE_NAME,
+    default: `${SITE_NAME} — Founding AI Engineer, LLMs & Drug Repurposing`,
     template: `%s — ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
+  // "./" resolves against each page's own path.
+  alternates: { canonical: "./" },
+  // No title/description here or under twitter: Next fills them per page.
   openGraph: {
-    title: SITE_NAME,
-    description: SITE_DESCRIPTION,
-    url: SITE_URL,
+    url: "./",
     siteName: SITE_NAME,
     locale: "en_US",
     type: "website",
+    images: [{ url: "/og", width: 1920, height: 1080, alt: SITE_NAME }],
   },
   robots: {
     index: true,
@@ -38,8 +40,6 @@ export const metadata: Metadata = {
     },
   },
   twitter: {
-    title: SITE_NAME,
-    description: SITE_DESCRIPTION,
     card: "summary_large_image",
   },
 };

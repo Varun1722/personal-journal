@@ -24,6 +24,8 @@ export async function GET() {
 
 ## key pages
 
+- [about](${SITE_URL}/start)
+- [projects and experience](${SITE_URL}/projects)
 - [all posts](${SITE_URL}/posts)
 - [now](${SITE_URL}/now)
 - [rss feed](${SITE_URL}/api/rss)

@@ -38,7 +38,7 @@ const StartPage = () => {
     <div>
       <article className="prose">
         <p>
-          Hii, I&apos;m Varun! I&apos;m a researcher, engineer, and sports
+          Hii, I&apos;m Varun Goyal! I&apos;m a researcher, engineer, and sports
           aficionado.
         </p>
 
@@ -48,9 +48,9 @@ const StartPage = () => {
         </p>
 
         <p>
-          Currently, I&apos;m an AI engineer at Virima Technologies, building
-          governance, guardrails and evaluation pipelines for agents. In
-          parallel, I&apos;m also working on making a language model that can
+          Currently, I&apos;m a founding AI engineer at Virima Technologies,
+          building governance, guardrails and evaluation pipelines for agents.
+          In parallel, I&apos;m also working on making a language model that can
           run on a CPU.
         </p>
 

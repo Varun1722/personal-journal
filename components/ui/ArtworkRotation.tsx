@@ -86,7 +86,7 @@ export default function ArtworkRotation() {
         <div className="flex flex-col items-center justify-center gap-4 md:gap-6 w-full max-w-[min(85vw,700px)] md:max-w-[min(60vw,600px)]">
           <Link
             href="/gallery"
-            className="relative w-full aspect-square max-h-[calc(100vh-320px)] md:max-h-[calc(100vh-280px)] cursor-pointer"
+            className="relative w-full aspect-square max-h-[calc(100vh-400px)] md:max-h-[calc(100vh-360px)] cursor-pointer"
             onPointerEnter={() => setPaused(true)}
             onPointerLeave={() => setPaused(false)}
           >
@@ -114,13 +114,20 @@ export default function ArtworkRotation() {
             </div>
           </Link>
 
-          <div className="flex flex-col items-center gap-2 pb-2">
-            <Link
-              href="/start"
-              className="text-sm text-ink dark:text-chalk hover:underline"
-            >
-              start here
-            </Link>
+          <div className="flex flex-col items-center gap-2 pb-2 text-center text-sm text-ink dark:text-chalk">
+            <h1 className="font-bold">Varun Goyal, founding AI engineer</h1>
+            <p className="max-w-md text-balance">
+              I build LLM agents with guardrails and evals, train small language
+              models, and work on drug repurposing.
+            </p>
+            <div className="mt-2 flex gap-6">
+              <Link href="/start" className="hover:underline">
+                start here
+              </Link>
+              <Link href="/projects" className="hover:underline">
+                projects
+              </Link>
+            </div>
           </div>
         </div>
       </div>

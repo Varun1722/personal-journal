@@ -27,7 +27,7 @@ multi-agent platform integrating OpenClaw, Pi, and Hermes harnesses.
 ## done?
 
 - [small-GPT](https://github.com/Varun1722/super-miniGPT): built a small language model from scratch
-- [heisenberg](https://drug-repurposing-heisenberg.vercel.app): a drug repurposing engine to find potential drug for rare diseases (a working prototype complimenting the research)
+- [heisenberg](https://www.heisenberglabs.in): a drug repurposing engine to find potential drugs for rare diseases. name a disease and it reads the studies and trials, ranks existing drugs, then checks up to a hundred of them down to a shortlist of ten (a working prototype complementing the research)
 - [voice-M.D.](https://github.com/Varun1722/Pharmacy-Voice-Agent): a voice-enabled virtual pharmacy assistant for interacting with a pharmacy system
 - [pep-guardiola-system](https://github.com/Varun1722/Player-ReID): football analysis system focused on player re-identification
 
