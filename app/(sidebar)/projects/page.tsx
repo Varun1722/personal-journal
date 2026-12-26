@@ -30,20 +30,6 @@ const SELECTED: Project[] = [
     links: [{ text: "try it", href: "https://www.heisenberglabs.in" }],
   },
   {
-    name: "pep-guardiola-system",
-    when: "2025",
-    field: "computer vision",
-    description:
-      "Football match analysis that recognises the same player again after he is hidden or leaves the frame.",
-    links: [
-      {
-        text: "report",
-        href: "https://www.notion.so/Player-Re-Identification-in-Soccer-22ba64b5946080959b56e6e10f968b7b",
-      },
-      { text: "code", href: "https://github.com/Varun1722/Player-ReID" },
-    ],
-  },
-  {
     name: "voice-M.D.",
     when: "2025",
     field: "voice agents",
@@ -64,6 +50,20 @@ const SELECTED: Project[] = [
       "A small GPT written from scratch in PyTorch, from self-attention and transformer blocks to sampling.",
     links: [
       { text: "code", href: "https://github.com/Varun1722/super-miniGPT" },
+    ],
+  },
+  {
+    name: "pep-guardiola-system",
+    when: "2025",
+    field: "computer vision",
+    description:
+      "Football match analysis that recognises the same player again after he is hidden or leaves the frame.",
+    links: [
+      {
+        text: "report",
+        href: "https://www.notion.so/Player-Re-Identification-in-Soccer-22ba64b5946080959b56e6e10f968b7b",
+      },
+      { text: "code", href: "https://github.com/Varun1722/Player-ReID" },
     ],
   },
 ];
