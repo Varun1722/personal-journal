@@ -2,7 +2,7 @@
 import useSWR from "swr";
 
 interface CuriusLink {
-  id: string;
+  id: number;
   title: string;
   link: string;
   createdDate: string;
@@ -25,12 +25,12 @@ function formatTime(dateString: string): string {
 }
 
 export default function CuriusPage() {
-  const { data, isLoading, error } = useSWR<{ data: { links: CuriusLink[] } }>(
+  const { data, isLoading, error } = useSWR<{ links: CuriusLink[] }>(
     "/api/curius",
     fetcher
   );
 
-  const links = data?.data?.links ?? [];
+  const links = data?.links ?? [];
 
   return (
     <div>
