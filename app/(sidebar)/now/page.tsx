@@ -27,8 +27,8 @@ export default async function NowPage() {
         </p>
         <ul className="list-disc">
           <li>
-            building governance and guardrails for ITSM agents at @{" "}
-            <a href="https://virima.com/">Virima</a>
+            founding AI engineer at <a href="https://virima.com/">Virima</a>,
+            building governance and guardrails for ITSM agents
           </li>
           <li>finding balance between work, badminton, and the gym</li>
           <li>trying to think and research more</li>
@@ -79,7 +79,7 @@ export default async function NowPage() {
           )}
         </section>
         <p className="text-sm text-ink/60 dark:text-chalk/60 mt-6">
-          Last updated: August 14, 2026
+          Last updated: December 26, 2026
         </p>
       </article>
     </div>

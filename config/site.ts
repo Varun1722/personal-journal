@@ -8,4 +8,4 @@ export const SITE_URL =
   process.env.NEXT_PUBLIC_ROOT_URL ?? VERCEL_URL ?? "http://localhost:3000";
 export const SITE_NAME = "Varun Goyal";
 export const SITE_DESCRIPTION =
-  "Notes, projects, and curiosities by Varun Goyal.";
+  "Varun Goyal is a founding AI engineer at Virima in Bengaluru. He builds LLM agents, guardrails and evals, trains small language models, and works on drug repurposing.";
