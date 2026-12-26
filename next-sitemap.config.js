@@ -13,6 +13,7 @@ module.exports = {
     "/*.png",
     "/*.ico",
     "/flashcards",
+    "/gallery",
     "/hn",
     "/search",
     "/tags",

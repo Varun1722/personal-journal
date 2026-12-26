@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { SketchIcon, SIGNATURE_RATIO } from "@/components/ui/SketchIcon";
-import { SITE_NAME, SITE_URL } from "@/config/site";
+import { PERSON, SITE_NAME, SITE_URL } from "@/config/site";
 
 // The landing page intentionally remains independent from the sidebar layout.
 export const dynamic = "force-static";
@@ -11,6 +11,7 @@ const jsonLd = {
   name: SITE_NAME,
   alternateName: "varungoyal.me",
   url: SITE_URL,
+  about: PERSON,
 };
 
 // `top` is where the note sits beside the drawing and `at` is the point its

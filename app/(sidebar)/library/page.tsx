@@ -5,7 +5,7 @@ import { LIBRARY_MD } from "@/config/paths";
 
 export const metadata: Metadata = {
   title: "library",
-  description: "books i've read",
+  description: "Books Varun Goyal is reading, has read, and plans to read.",
 };
 
 export const dynamic = "force-static";
