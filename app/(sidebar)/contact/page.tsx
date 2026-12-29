@@ -4,8 +4,9 @@ import Image from "next/image";
 import { Box, Code2, Pencil, Play, Scroll } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "findme",
-  description: "Places to find Varun Goyal online.",
+  title: "Contact",
+  description:
+    "How to reach Varun Goyal, AI engineer in Bengaluru: email, LinkedIn, X, GitHub and Substack.",
 };
 
 type LinkItemProps = {

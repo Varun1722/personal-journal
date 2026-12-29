@@ -41,6 +41,13 @@ const nextConfig: NextConfig = {
       : []),
   ],
   headers: async () => [
+    // Pages with nothing on them yet, kept out of search results. When one gets
+    // content, remove it here (and from `exclude` in next-sitemap.config.js).
+    {
+      source:
+        "/:page(flashcards|gallery|hn|search|tags|thoughts|tweet|wave|wiki)",
+      headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+    },
     {
       source: "/fonts/:path*",
       headers: [

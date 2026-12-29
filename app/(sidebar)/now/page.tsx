@@ -16,6 +16,7 @@ export default async function NowPage() {
 
   return (
     <div>
+      <h1 className="sr-only">What Varun Goyal is doing now</h1>
       <article className="prose">
         <p>
           this is a <a href="https://sive.rs/nowff">now</a> page
